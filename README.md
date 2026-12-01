@@ -25,14 +25,14 @@ packshot, který přišel od klienta.
 
 ## 🎨 Design
 
+Od 1. 12. 2026 stejný systém jako tadeas-ujvary.cz, jen na tmavém plátně kvůli videím.
+
 | | |
 |---|---|
-| Akcentová zelená | `#2F9550` |
-| Ink / text | `#0c1410` |
-| Papír / pozadí | `#f6f7f4` |
-| Fonty | Inter (UI/text) + Instrument Serif (italic akcenty) |
-
----
+| Pozadí | `#111110` |
+| Text | `#EDECE7` |
+| Akcent (zelená značky, ztlumená) | `#62B983` |
+| Font | Schibsted Grotesk |
 
 ## 📁 Struktura
 
@@ -68,7 +68,8 @@ python3 -m http.server 8785
 
 ## ☁️ Nasazení
 
-Statický web → Vercel projekt `ujvary-studio`, bez buildu.
+Statický web → Cloudflare Worker `ujvary-studio` (jen assets), bez buildu:
+`cd /private/tmp && npx --yes wrangler@4 deploy --config <abs cesta>/wrangler.jsonc`
 
 ---
 
